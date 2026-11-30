@@ -5,12 +5,16 @@
   "auto_solve_dates": [],
   "today": {
     "date": "2026-11-30",
-    "question_slug": "",
-    "question_title": "",
-    "difficulty": "",
-    "tags": [],
+    "question_slug": "apply-discount-every-n-orders",
+    "question_title": "Apply Discount Every n Orders",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Design"
+    ],
     "is_solved": false,
-    "morning_sent": false,
+    "morning_sent": true,
     "hints_generated": false,
     "hints_cache": [],
     "current_hint_level": 0,
