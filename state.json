@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "week_start": "2026-11-30",
+  "week_start": "2026-12-07",
   "auto_solves_this_week": 0,
   "auto_solve_dates": [],
   "today": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "question_slug": "",
     "question_title": "",
     "difficulty": "",
