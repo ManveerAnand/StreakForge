@@ -4,16 +4,13 @@
   "auto_solves_this_week": 0,
   "auto_solve_dates": [],
   "today": {
-    "date": "2026-12-11",
-    "question_slug": "subsequence-after-one-replacement",
-    "question_title": "Subsequence After One Replacement",
-    "difficulty": "Medium",
-    "tags": [
-      "Two Pointers",
-      "String"
-    ],
+    "date": "2026-12-12",
+    "question_slug": "",
+    "question_title": "",
+    "difficulty": "",
+    "tags": [],
     "is_solved": false,
-    "morning_sent": true,
+    "morning_sent": false,
     "hints_generated": false,
     "hints_cache": [],
     "current_hint_level": 0,
